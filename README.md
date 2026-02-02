@@ -1,3 +1,3 @@
 # my-first-repo
 <br>
-Author:- Ganesh Gore
+Author:- Ganesh Gore (JSPM)
